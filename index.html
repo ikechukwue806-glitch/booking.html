@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Room - Bogobiri House</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#111;
+color:white;
+margin:0;
+padding:0;
+}
+.container{
+max-width:700px;
+margin:50px auto;
+padding:20px;
+}
+h1{
+text-align:center;
+}
+form{
+background:#222;
+padding:25px;
+border-radius:12px;
+}
+input,select,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:6px;
+}
+button{
+background:#d4a017;
+color:white;
+border:none;
+padding:14px;
+width:100%;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+}
+button:hover{
+opacity:.9;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Book Your Stay</h1>
+
+<form>
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email">
+
+<label>Check-In Date</label>
+<input type="date">
+
+<label>Check-Out Date</label>
+<input type="date">
+
+<label>Room Type</label>
+<select>
+<option>Standard Room</option>
+<option>Deluxe Room</option>
+<option>Executive Suite</option>
+</select>
+
+<label>Special Requests</label>
+<textarea rows="4"></textarea>
+
+<button type="submit">Book Now</button>
+</form>
+
+</div>
+
+</body>
+</html>
